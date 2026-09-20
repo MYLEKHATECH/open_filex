@@ -1,3 +1,6 @@
+## 4.7.1
+* Add Swift Package Manager support for iOS: moved native sources to `ios/open_filex/Sources/open_filex` with a `Package.swift` manifest, keeping the CocoaPods podspec working for existing consumers.
+
 ## 4.7.0
 * Fix Android compatibility issues after Flutter 3.29.0 upgrade (Thanks to [mufassalhussain](https://github.com/mufassalhussain), PR[#19](https://github.com/javaherisaber/open_filex/pull/19))
 
